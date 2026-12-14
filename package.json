@@ -25,5 +25,10 @@
         "vue-template-compiler": "^2.7.16",
         "webpack": "^5.88.2",
         "webpack-cli": "^4.9.2"
+    },
+    "overrides": {
+        "websocket-driver": "^0.8.3",
+        "webpack-dev-middleware": "^7.4.6",
+        "postcss": "^8.5.35"
     }
 }
